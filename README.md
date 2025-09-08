@@ -1,5 +1,5 @@
-📘 AI Student Notes Chatbot (RAG + Tutor Fallback)
-📖 Overview
+# 📘 AI Student Notes Chatbot (RAG + Tutor Fallback)
+# 📖 Overview
 
 Preparing for exams or revising from long notes can be stressful 😵. This project solves that problem by providing a personal AI-powered chatbot that works directly with your own study material.
 
@@ -10,21 +10,27 @@ No worries — the chatbot automatically switches to Tutor Mode, where it uses g
 
 In short, this tool works like a personal AI study assistant, helping students save time, revise effectively, and get structured answers anytime.
 
-✨ Features
+# ✨ Features
 
-📂 Upload Notes: Supports TXT, DOCX, and PDF formats.
+# 📂 Upload Notes:
+  Supports TXT, DOCX, and PDF formats.
 
-🔎 RAG (Retrieval Augmented Generation): Fetches answers directly from your notes.
+# 🔎 RAG (Retrieval Augmented Generation):
+  Fetches answers directly from your notes.
 
-🧑‍🏫 Tutor Fallback Mode: If your notes don’t have the answer, the chatbot uses general knowledge.
+# 🧑‍🏫 Tutor Fallback Mode: 
+  If your notes don’t have the answer, the chatbot uses general knowledge.
 
-🎛️ Custom Answer Styles: Choose between Concise, Medium, or Detailed explanations.
+# 🎛️ Custom Answer Styles: 
+  Choose between Concise, Medium, or Detailed explanations.
 
-⚡ Multiple Models: Works with HuggingFace models like Flan-T5, Tiny GPT-2, etc.
+# ⚡ Multiple Models: 
+  Works with HuggingFace models like Flan-T5, Tiny GPT-2, etc.
 
-✅ Cited Answers: Displays which part of your notes the answer was taken from.
+# ✅ Cited Answers: 
+  Displays which part of your notes the answer was taken from.
 
-🛠️ Tech Stack
+# 🛠️ Tech Stack
 
 Streamlit – For building the interactive user interface.
 
@@ -36,7 +42,7 @@ HuggingFace Transformers – Provides LLMs & embeddings.
 
 Sentence-Transformers (all-MiniLM-L6-v2) – Embedding model for semantic search.
 
-⚙️ Installation & Setup
+# ⚙️ Installation & Setup
 
 Clone the repository
 
@@ -64,11 +70,11 @@ export HUGGINGFACEHUB_API_TOKEN=your_token_here
 setx HUGGINGFACEHUB_API_TOKEN "your_token_here"
 
 
-Run the Streamlit app
+# Run the Streamlit app
 
 streamlit run app.py
 
-📂 Usage
+# 📂 Usage
 
 Upload your notes (TXT, DOCX, or PDF).
 
@@ -78,7 +84,7 @@ Ask any question related to your uploaded notes (or general knowledge).
 
 Get structured, exam-style answers with cited sources.
 
-👉 Example Use Case:
+# 👉 Example Use Case:
 
 Upload your lecture notes on Artificial Intelligence.
 
@@ -86,29 +92,29 @@ Ask: “Explain BFS and DFS with examples”.
 
 The chatbot will search your notes and return a clear, exam-ready answer.
 
-🎯 Why This Project is Important
+# 🎯 Why This Project is Important
 
-🎓 For Students: Saves revision time, turns long notes into a Q&A assistant.
+# 🎓 For Students: Saves revision time, turns long notes into a Q&A assistant.
 
-📚 For Teachers: Quickly prepare Q&A sets from lecture material.
+# 📚 For Teachers: Quickly prepare Q&A sets from lecture material.
 
-⚡ For Self-learners: Acts as a personal tutor for new topics.
+# ⚡ For Self-learners: Acts as a personal tutor for new topics.
 
-🔍 For Anyone: Easy access to information from your own documents.
+# 🔍 For Anyone: Easy access to information from your own documents.
 
 This tool is especially useful for exam prep, where structured answers and quick lookups are essential.
 
-🚀 Future Improvements
+# 🚀 Future Improvements
 
-📂 Support for uploading multiple PDFs at once.
+# 📂 Support for uploading multiple PDFs at once.
 
-🤖 Integration with OpenAI and Llama models.
+# 🤖 Integration with OpenAI and Llama models.
 
-🧮 Better formula & math rendering with LaTeX.
+# 🧮 Better formula & math rendering with LaTeX.
 
-🌐 Option to deploy as a web app for students worldwide.
+# 🌐 Option to deploy as a web app for students worldwide.
 
-🤝 Contributing
+# 🤝 Contributing
 
 Contributions are welcome!
 
@@ -116,6 +122,6 @@ Open an issue for bugs or feature requests.
 
 Submit a pull request to suggest improvements.
 
-📜 License
+# 📜 License
 
 This project is licensed under the MIT License – feel free to use and improve it!
