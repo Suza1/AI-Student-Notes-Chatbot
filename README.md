@@ -47,6 +47,7 @@ Sentence-Transformers (all-MiniLM-L6-v2) – Embedding model for semantic search
 Clone the repository
 
 git clone https://github.com/Suza1/AI-Student-Notes-Chatbot.git
+
 cd AI-Student-Notes-Chatbot
 
 
@@ -62,6 +63,9 @@ pip install streamlit langchain langchain-community transformers torch sentence-
 
 Add your HuggingFace API key (Get a free key here
 )
+  
+https://huggingface.co/settings/tokens
+
 
 # Mac/Linux
 export HUGGINGFACEHUB_API_TOKEN=your_token_here  
@@ -94,32 +98,32 @@ The chatbot will search your notes and return a clear, exam-ready answer.
 
 # 🎯 Why This Project is Important
 
-# 🎓 For Students: Saves revision time, turns long notes into a Q&A assistant.
+ 🎓 For Students: Saves revision time, turns long notes into a Q&A assistant.
 
-# 📚 For Teachers: Quickly prepare Q&A sets from lecture material.
+ 📚 For Teachers: Quickly prepare Q&A sets from lecture material.
 
-# ⚡ For Self-learners: Acts as a personal tutor for new topics.
+ ⚡ For Self-learners: Acts as a personal tutor for new topics.
 
-# 🔍 For Anyone: Easy access to information from your own documents.
+ 🔍 For Anyone: Easy access to information from your own documents.
 
-This tool is especially useful for exam prep, where structured answers and quick lookups are essential.
+ This tool is especially useful for exam prep, where structured answers and quick lookups are essential.
 
 # 🚀 Future Improvements
 
-# 📂 Support for uploading multiple PDFs at once.
+ 📂 Support for uploading multiple PDFs at once.
 
-# 🤖 Integration with OpenAI and Llama models.
+ 🤖 Integration with OpenAI and Llama models.
 
-# 🧮 Better formula & math rendering with LaTeX.
+ 🧮 Better formula & math rendering with LaTeX.
 
-# 🌐 Option to deploy as a web app for students worldwide.
+ 🌐 Option to deploy as a web app for students worldwide.
 
 # 🤝 Contributing
 
 Contributions are welcome!
 
 Open an issue for bugs or feature requests.
-
+   
 Submit a pull request to suggest improvements.
 
 # 📜 License
