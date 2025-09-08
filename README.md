@@ -12,22 +12,22 @@ In short, this tool works like a personal AI study assistant, helping students s
 
 # ✨ Features
 
-# 📂 Upload Notes:
+ 📂 Upload Notes:
   Supports TXT, DOCX, and PDF formats.
 
-# 🔎 RAG (Retrieval Augmented Generation):
+ 🔎 RAG (Retrieval Augmented Generation):
   Fetches answers directly from your notes.
 
-# 🧑‍🏫 Tutor Fallback Mode: 
+ 🧑‍🏫 Tutor Fallback Mode: 
   If your notes don’t have the answer, the chatbot uses general knowledge.
 
-# 🎛️ Custom Answer Styles: 
+ 🎛️ Custom Answer Styles: 
   Choose between Concise, Medium, or Detailed explanations.
 
-# ⚡ Multiple Models: 
+ ⚡ Multiple Models: 
   Works with HuggingFace models like Flan-T5, Tiny GPT-2, etc.
 
-# ✅ Cited Answers: 
+ ✅ Cited Answers: 
   Displays which part of your notes the answer was taken from.
 
 # 🛠️ Tech Stack
