@@ -8,7 +8,7 @@ import os
 import textwrap
 
 # ==== CONFIG ====
-os.environ["HUGGINGFACEHUB_API_TOKEN"] = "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"
+os.environ["HUGGINGFACEHUB_API_TOKEN"] = "hf_xxxxxx"
 
 st.set_page_config(page_title="AI Notes Chatbot", layout="wide")
 st.title("📘 AI Student Notes Chatbot (STRICT RAG + Tutor Fallback)")
@@ -194,3 +194,4 @@ if query and retriever and st.session_state.llm:
 for chat in st.session_state.chat_history:
     with st.chat_message(chat["role"]):
         st.markdown(chat["content"])
+
