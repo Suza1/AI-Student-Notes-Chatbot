@@ -34,40 +34,43 @@ If the answer is not found in your notes, the chatbot switches to **Tutor Mode**
 2. Create a virtual environment & install dependencies:
    
    pip install -r requirements.txt
+   
    pip install streamlit langchain langchain-community transformers torch sentence-transformers faiss-cpu PyPDF2 python-docx
 
 4. Add your HuggingFace API key (get a free key here):
 
-export HUGGINGFACEHUB_API_TOKEN=your_token_here   # Mac/Linux
-setx HUGGINGFACEHUB_API_TOKEN "your_token_here"   # Windows (CMD)   
+   export HUGGINGFACEHUB_API_TOKEN=your_token_here   # Mac/Linux
+   
+   setx HUGGINGFACEHUB_API_TOKEN "your_token_here"   # Windows (CMD)   
 
 4. Run the Streamlit app:
 
-streamlit run app.py
+   streamlit run app.py
 
-📂 Usage
+   📂 Usage
 
-Upload your notes (TXT, DOCX, PDF).
+   Upload your notes (TXT, DOCX, PDF).
 
-Select your preferred answer style & model.
+   Select your preferred answer style & model.
 
-Ask any question related to your notes or outside.
+   Ask any question related to your notes or outside.
 
-Get structured, exam-style answers with cited sources.
+   Get structured, exam-style answers with cited sources.
 
-🚀 Future Improvements
+   🚀 Future Improvements
 
-Support for multiple PDFs at once
+   Support for multiple PDFs at once
 
-Integration with OpenAI / Llama models
+   Integration with OpenAI / Llama models
 
-Improved formula rendering with LaTeX
+   Improved formula rendering with LaTeX
 
-🤝 Contributing
+   🤝 Contributing
 
-Contributions are welcome!
-Feel free to open an issue or submit a pull request with improvements.
+    Contributions are welcome!
+   
+    Feel free to open an issue or submit a pull request with improvements.
 
-📜 License
+   📜 License
 
-This project is licensed under the MIT License.
+   This project is licensed under the MIT License.
