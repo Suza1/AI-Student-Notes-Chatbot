@@ -33,6 +33,7 @@ If the answer is not found in your notes, the chatbot switches to **Tutor Mode**
    cd AI-Student-Notes-Chatbot
 2. Create a virtual environment & install dependencies:
    
+   pip install -r requirements.txt
    pip install streamlit langchain langchain-community transformers torch sentence-transformers faiss-cpu PyPDF2 python-docx
 
 4. Add your HuggingFace API key (get a free key here):
